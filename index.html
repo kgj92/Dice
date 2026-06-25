@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>주사위 굴리기</title>
+  <style>
+    body { margin: 0; overflow: hidden; position: relative; }
+    #rollButton {
+      position: absolute;
+      top: 100px; /* 화면 위에서 약간 떨어지도록 */
+      left: 50%; /* 가운데 정렬 */
+      transform: translateX(-50%);
+      padding: 30px 60px; /* 버튼 크기 대폭 증가 */
+      font-size: 32px; /* 글자 크기도 증가 */
+      z-index: 1;
+      border: none;
+      border-radius: 12px;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    }
+    #rollButton:active {
+      transform: translateX(-50%) scale(0.98);
+    }
+    #adContainer {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      text-align: center;
+      z-index: 1;
+      background-color: rgba(255, 255, 255, 0.8);
+    }
+  </style>
+  <meta name="description" content="주사위 굴리기 사이트">
+  <meta property="og:type" content="website"> 
+  <meta property="og:title" content="주사위 굴려주는 사이트">
+  <meta property="og:description" content="Roll Dice 버튼을 누르면 주사위를 굴립니다">
+  <meta property="og:image" content="http://www.mysite.com/myimage.jpg">
+  <meta property="og:url" content="http://www.mysite.com">
+  <meta name="naver-site-verification"  content="379ffa8f8aff40466dd9624f351a581d8a211077" />
+</head>
+<body>
+  <button id="rollButton">Roll Dice</button>
+
+  <!-- 광고 배너 영역 -->
+  <div id="adContainer">
+       <ins class="kakao_ad_area" style="display:none;"
+          data-ad-unit = "DAN-HeVAmGGJC4m8oHv6"
+          data-ad-width = "728"
+          data-ad-height = "90"></ins>
+       <script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+  </div>
+
+  <!-- Three.js 라이브러리 -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+  <!-- 외부 자바스크립트 -->
+  <script src="app.js"></script>
+</body>
+</html>
